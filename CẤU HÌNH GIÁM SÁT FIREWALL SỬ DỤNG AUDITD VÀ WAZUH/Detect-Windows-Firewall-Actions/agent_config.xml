@@ -1,0 +1,7 @@
+
+  	<localfile>
+		<location>Microsoft-Windows-Windows Firewall With Advanced Security/Firewall</location>
+		<log_format>eventchannel</log_format>
+		<query>Event/System[EventID=2003 or EventID=2004 or EventID=2005 or EventID=2006 or EventID=2097 or EventID=2099]</query>
+	</localfile>
+  ...
